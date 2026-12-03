@@ -34,5 +34,5 @@ abstract: 'Orthoptera species are vulnerable to extinction on a global scale. Gr
 
 
   We assessed both species as EN after International Union for Conservation of Nature (IUCN) criteria and a suite of conservation measures are suggested for their status improvement.'
-citations: 5
+citations: 9
 ---

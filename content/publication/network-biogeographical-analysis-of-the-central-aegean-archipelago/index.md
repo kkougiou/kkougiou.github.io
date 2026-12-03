@@ -23,5 +23,5 @@ abstract: '**Aim.** Although the factors shaping plant species richness patterns
 
 
   **Main conclusions.** The borders of the five modules correspond remarkably well to the palaeogeographical and climatic compartmentalization of the Cyclades. The flora of the Cyclades has not yet reached the relaxation phase and the region may act as an ecogeographical filter for the distribution of several plant lineages. Naxos, Milos and Anafi play an important role for the network''s connectivity, while at least five adjacent phytogeographical regions affect the distribution patterns of the endemic taxa present in the Cyclades.'
-citations: 57
+citations: 62
 ---

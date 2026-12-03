@@ -26,5 +26,5 @@ abstract: '**Aim.** The Aegean Archipelago has been the focal research area for 
 
 
   **Main conclusions.** The borders of the six biogeographical regions in the Aegean correspond well to the region''s palaeogeographical evolution from the middle Miocene to the end of the Pleistocene. The Central Aegean acts as an ecogeographical filter for the distribution of several plant lineages across the Aegean Sea, while there seems to be a N–S‐oriented biogeographical barrier in the Aegean corresponding to the palaeogeographical situation during the middle Ionian. These biogeographical barriers have been fundamental for both plants and animals.'
-citations: 75
+citations: 80
 ---

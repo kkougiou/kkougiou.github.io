@@ -22,5 +22,5 @@ abstract: '**Background.** In Epirus, Greece, orchids have been traditionally ha
 
 
   **Conclusions.** Our findings show that salep collection is still ongoing in Epirus. Our interview results and our population study indicate that current levels of collection are not significantly affecting the abundance of the Elder-flowered orchid in Epirus subalpine meadows. However, the expanding commercial collection could reach levels that threaten the species. There is a need for a longer-term monitoring of these orchid populations, and a more effective modeling of the species’ response to different harvesting pressures.'
-citations: 19
+citations: 30
 ---

@@ -33,5 +33,5 @@ abstract: '**Motivation.** The intrinsic characteristics of islands make them a 
 
 
   **Major taxa and level of measurement.** While not focusing on specific taxa, the study lays the foundation for comprehensive research on Mediterranean islands, facilitating comparisons and investigations into the distribution of native, endemic or alien species. The level of measurement is extensive, encompassing a wide range of variables and providing polygonal features rather than centroids'' coordinates.'
-citations: 12
+citations: 16
 ---

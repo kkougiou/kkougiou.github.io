@@ -24,5 +24,5 @@ abstract: '**Introduction.** Fifty-seven orchid species have been so far reporte
 
 
   **Discussion.** Although there is not a prevailing decline, the absence of significant change in hectad occupancy overall cannot be accepted as proof that all is well with orchids in the British Isles, since examination on finer scales could reveal significant declines at the population level. There have also been redistributions of diversity on small and large spatial scales, emphasizing a major role for processes operating across a range of scales in spatial as well as temporal variability.'
-citations: 1
+citations: 2
 ---

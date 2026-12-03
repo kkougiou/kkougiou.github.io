@@ -28,5 +28,5 @@ abstract: '**Aim.** The small‐island effect (SIE) describes a different relati
 
 
   **Main conclusion.** Overall, our results provide an example of a SIE in the analysis of island phylogenetic community structure, and point to a role of habitat diversity in driving the SIE more generally.'
-citations: 57
+citations: 62
 ---
